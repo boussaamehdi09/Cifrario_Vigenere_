@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cifrario_Vigenere", "Cifrario_Vigenere\Cifrario_Vigenere.csproj", "{8259E3C0-1B8A-481E-B826-85D41B3527B0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8259E3C0-1B8A-481E-B826-85D41B3527B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8259E3C0-1B8A-481E-B826-85D41B3527B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8259E3C0-1B8A-481E-B826-85D41B3527B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8259E3C0-1B8A-481E-B826-85D41B3527B0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F1F94E37-F6CF-416E-91C3-4C0BDA8DAB5C}
+	EndGlobalSection
+EndGlobal
